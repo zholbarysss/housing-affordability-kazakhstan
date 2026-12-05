@@ -222,3 +222,9 @@ remain between cities and housing types.
 This project demonstrates how data wrangling, statistical
 analysis, visualization, and machine learning can be combined
 to investigate a real-world economic problem.
+
+
+
+## Interactive Tableau Dashboard
+
+[View the Interactive Dashboard](https://public.tableau.com/app/profile/yerali.aitkazy/viz/HousingAffordabilityinKazakhstan20112025_/HousingAffordabilityDashboard)
